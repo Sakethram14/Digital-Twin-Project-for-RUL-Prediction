@@ -249,4 +249,4 @@ After a run, see:
 
 ## 📄 License
 
-No license file is currently included. Add one (e.g., MIT) to clarify reuse terms. The C-MAPSS dataset is provided by the NASA Prognostics Center of Excellence.
+MIT License is currently included. The C-MAPSS dataset is provided by the NASA Prognostics Center of Excellence.
